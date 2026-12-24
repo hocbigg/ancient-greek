@@ -50,6 +50,7 @@
 ## Digital Tools & Study Aids
 
 - [Alpheios Reading Tools](https://alpheios.net/) - Free browser extension that provides instant morphological parsing, inflection tables, and dictionary definitions when double-clicking Greek words on any website.
+- [daïmōnes](https://daimones.ai/) - Conversational AI for classical philosophy built around an Aristotle persona. Trained on original Ancient Greek manuscripts rather than secondary translations, it runs an LLM that reasons directly in Ancient Greek, and supports dialogue in polytonic Ancient Greek or English. Commercial service with a free tier of 3 messages a day.
 - [Diogenes](https://community.dur.ac.uk/p.j.heslin/Software/Diogenes/) - Free desktop software designed for fast, granular lexical searches across classical databases (TLG, PHI) with integrated LSJ lexica.
 - [Greek Font Society (GFS)](https://greekfontsociety-gfs.gr/) - Archive of free, open-source digital typefaces based on historical classical and Renaissance Greek typography.
 - [Learning Ancient Greek (The Open University / OpenLearn)](https://fass.open.ac.uk/classical-studies/learning-ancient-greek) - Introductory study guides, taster modules, and independent learning advice for self-directed classicists.
